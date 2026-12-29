@@ -1,0 +1,3 @@
+Facial|30|1700
+Haircut|30|400
+Beard|60|500

@@ -1,0 +1,5 @@
+admin|qwerty|customer|03000000000|C01
+osama_admin|qwerty|admin|Osama|-
+admin_slot|qwerty|admin|Osama|-
+tester|testing|customer|Osama|C02
+testing|qwerty|admin|Osama|-
