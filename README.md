@@ -9,6 +9,7 @@ A console-based appointment booking system in Python for salons, clinics and oth
 - Cancel, reschedule and an automatic waiting list
 - Attendance tracking and daily revenue report
 - Data saved in plain text files
+- The data folder contains dummy sample data for demonstration only.
 
 ## How to run
 Requires Python 3. No external libraries.
